@@ -1,0 +1,6 @@
+aws_region         = "us-east-1"
+app_name           = "sample-app"
+vpc_cidr           = "10.0.0.0/16"
+public_subnet_cidr = "10.0.1.0/24"
+
+# image_name and git_sha are injected by CI — do not set here
